@@ -1,31 +1,25 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Code\\AlgorithmAtlas\\AlgorithmAtlas.csproj": {}
+    "C:\\Users\\darko\\Documents\\Code\\AlgorithmAtlas\\AlgorithmAtlas.csproj": {}
   },
   "projects": {
-    "D:\\Code\\AlgorithmAtlas\\AlgorithmAtlas.csproj": {
+    "C:\\Users\\darko\\Documents\\Code\\AlgorithmAtlas\\AlgorithmAtlas.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Code\\AlgorithmAtlas\\AlgorithmAtlas.csproj",
+        "projectUniqueName": "C:\\Users\\darko\\Documents\\Code\\AlgorithmAtlas\\AlgorithmAtlas.csproj",
         "projectName": "AlgorithmAtlas",
-        "projectPath": "D:\\Code\\AlgorithmAtlas\\AlgorithmAtlas.csproj",
+        "projectPath": "C:\\Users\\darko\\Documents\\Code\\AlgorithmAtlas\\AlgorithmAtlas.csproj",
         "packagesPath": "C:\\Users\\darko\\.nuget\\packages\\",
-        "outputPath": "D:\\Code\\AlgorithmAtlas\\obj\\",
+        "outputPath": "C:\\Users\\darko\\Documents\\Code\\AlgorithmAtlas\\obj\\",
         "projectStyle": "PackageReference",
-        "fallbackFolders": [
-          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-        ],
         "configFilePaths": [
-          "C:\\Users\\darko\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+          "C:\\Users\\darko\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
         ],
         "sources": {
-          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -45,7 +39,7 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "10.0.300"
+        "SdkAnalysisLevel": "11.0.100"
       },
       "frameworks": {
         "net10.0": {
@@ -59,7 +53,7 @@
             "Microsoft.AspNetCore.App.Internal.Assets": {
               "suppressParent": "All",
               "target": "Package",
-              "version": "[10.0.9, )",
+              "version": "[10.0.16, )",
               "autoReferenced": true
             },
             "Microsoft.AspNetCore.Components.WebAssembly": {
@@ -71,16 +65,20 @@
               "target": "Package",
               "version": "[10.0.8, )"
             },
+            "Microsoft.Extensions.Validation": {
+              "target": "Package",
+              "version": "[10.0.16, )"
+            },
             "Microsoft.NET.ILLink.Tasks": {
               "suppressParent": "All",
               "target": "Package",
-              "version": "[10.0.9, )",
+              "version": "[10.0.16, )",
               "autoReferenced": true
             },
             "Microsoft.NET.Sdk.WebAssembly.Pack": {
               "suppressParent": "All",
               "target": "Package",
-              "version": "[10.0.9, )",
+              "version": "[10.0.16, )",
               "autoReferenced": true
             },
             "MudBlazor": {
@@ -101,8 +99,20 @@
           "warn": true,
           "downloadDependencies": [
             {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[10.0.16, 10.0.16]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[10.0.16, 10.0.16]"
+            },
+            {
               "name": "Microsoft.NETCore.App.Runtime.Mono.browser-wasm",
-              "version": "[10.0.9, 10.0.9]"
+              "version": "[10.0.16, 10.0.16]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[10.0.16, 10.0.16]"
             }
           ],
           "frameworkReferences": {
@@ -110,7 +120,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.301/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.101/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",
